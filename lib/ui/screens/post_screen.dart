@@ -5,6 +5,8 @@ import 'package:scale_up_task/state_controllers/post_screen_controller.dart';
 class PostScreen extends StatelessWidget {
   final PostScreenController postController = Get.put(PostScreenController());
 
+   PostScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

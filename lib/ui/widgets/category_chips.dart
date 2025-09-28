@@ -6,7 +6,7 @@ final List categoryChipList = ["All","Action","Anime","Sci fi","Thriller"];
 class CategoryChip extends StatelessWidget {
   final String label;
 
-  const CategoryChip({required this.label,});
+  const CategoryChip({super.key, required this.label,});
 
   @override
   Widget build(BuildContext context) {

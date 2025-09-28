@@ -8,7 +8,7 @@ import 'package:scale_up_task/ui/widgets/trending_movie_list.dart';
 import 'package:scale_up_task/ui/widgets/video_thumbnail_screen.dart';
 
 class HomeScreen extends StatelessWidget {
-
+const HomeScreen({super.key});
   // HomeScreenController homeScreenController = Get.put(HomeScreenController());
 
   @override

@@ -18,7 +18,7 @@ class ParentScreen extends StatelessWidget {
                 alignment: Alignment.bottomCenter,
                 child: CrystalNavigationBar(
                   outlineBorderColor: Colors.transparent,
-                  backgroundColor: Color(0xFF1C212A).withOpacity(0.5),
+                  backgroundColor: Color(0xFF1C212A).withAlpha(125),
                   indicatorColor: Colors.transparent,
                   currentIndex: controller.selectedTab,
                   onTap: controller.handleIndexChanged,
